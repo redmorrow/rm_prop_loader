@@ -1,0 +1,6 @@
+{
+  "format": 1,
+  "name": "My map",
+  "enabled": true,
+  "config": "config.lua"
+}
